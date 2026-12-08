@@ -31,3 +31,11 @@ llivewallpaper status
 ```
 
 Wayland sessions are not supported.
+
+## Author and license
+
+Copyright (c) 2026 Kyril Michenus. The project is released under the [MIT License](LICENSE), an open license. You can use, change, and share it.
+
+The program is provided as is. The author is not responsible for technical problems on a computer where it is installed.
+
+The installer does not add extra software. It copies this program into the home directory, adds a menu entry, and enables its Cinnamon extension. If a required package is already missing, the script stops and only prints the `apt` command. It does not run that command.
