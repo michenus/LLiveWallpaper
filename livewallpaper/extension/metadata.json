@@ -1,0 +1,7 @@
+{
+    "uuid": "llivewallpaper@llivewallpaper",
+    "name": "LLiveWallpaper",
+    "description": "Plays a muted video in the Cinnamon wallpaper layer, under the desktop icons",
+    "cinnamon-version": ["6.0"],
+    "url": ""
+}
